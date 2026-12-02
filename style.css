@@ -1,0 +1,287 @@
+:root {
+  --brown: #542f27;
+  --pink: #f9e1dc;
+  --cream: #fffaf2;
+  --orange: #bd5b38;
+  --text: #392c27;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 7%;
+  background: #fffaf2ee;
+  border-bottom: 1px solid #eaded2;
+}
+
+.logo {
+  color: var(--brown);
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a,
+.cart-link {
+  color: var(--brown);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+.cart-link:hover {
+  color: var(--orange);
+}
+
+.hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 65px 10%;
+  background: var(--pink);
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: var(--orange);
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 12px 0;
+  color: var(--brown);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 420px;
+  line-height: 1.7;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 13px 20px;
+  border-radius: 8px;
+  background: var(--orange);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover,
+.add-button:hover {
+  background: #99452c;
+}
+
+.hero-art {
+  display: grid;
+  width: 240px;
+  height: 240px;
+  flex: 0 0 240px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff8ee;
+  font-size: 7rem;
+}
+
+.menu-section {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.menu-section h2,
+.about h2,
+.contact h2 {
+  margin: 8px 0 28px;
+  color: var(--brown);
+  font-size: 2rem;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.product {
+  overflow: hidden;
+  padding: 16px;
+  border: 1px solid #eee2d6;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 6px 20px #542f270a;
+}
+
+.product-image {
+  display: grid;
+  min-height: 145px;
+  place-items: center;
+  border-radius: 10px;
+  background: #fff0e8;
+  font-size: 4rem;
+}
+
+.product h3 {
+  margin: 16px 0 6px;
+  color: var(--brown);
+}
+
+.product p {
+  min-height: 40px;
+  color: #75635b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.product-bottom strong {
+  color: var(--orange);
+  white-space: nowrap;
+}
+
+.add-button {
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--orange);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 55px 10%;
+  background: #f7ebe1;
+}
+
+.about-icon {
+  font-size: 6rem;
+}
+
+.about > div:last-child {
+  max-width: 560px;
+}
+
+.about h2 {
+  margin-bottom: 12px;
+}
+
+.about p:last-child {
+  line-height: 1.7;
+}
+
+.contact {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 12px;
+}
+
+.contact a {
+  color: var(--orange);
+  font-weight: bold;
+}
+
+footer {
+  padding: 18px;
+  background: var(--brown);
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 850px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header {
+    flex-wrap: wrap;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 560px) {
+  .header {
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-art {
+    width: 180px;
+    height: 180px;
+    flex-basis: 180px;
+    font-size: 5rem;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+}

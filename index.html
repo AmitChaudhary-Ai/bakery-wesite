@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet Home Bakery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">🍰 Sweet Home</a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="cart-link" href="#menu">
+      🛒 Cart: <span id="cart-count">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Freshly baked every day</p>
+        <h1>A little sweetness<br>for every moment 🍰</h1>
+        <p>Cakes, pastries, and cookies—made with care, just for you.</p>
+        <a class="button" href="#menu">Explore the menu</a>
+      </div>
+
+      <div class="hero-art" aria-label="Cake illustration">🎂</div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <p class="eyebrow">Our favourites</p>
+      <h2>Bakery Menu</h2>
+
+      <div class="products">
+        <article class="product">
+          <div class="product-image">🎂</div>
+          <h3>Chocolate Cake</h3>
+          <p>Rich, soft, and topped with creamy chocolate.</p>
+          <div class="product-bottom">
+            <strong>₹499</strong>
+            <button class="add-button" data-name="Chocolate Cake">
+              Add to cart
+            </button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">🧁</div>
+          <h3>Vanilla Cupcake</h3>
+          <p>Light and fluffy, with delicious vanilla cream.</p>
+          <div class="product-bottom">
+            <strong>₹99</strong>
+            <button class="add-button" data-name="Vanilla Cupcake">
+              Add to cart
+            </button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">🥐</div>
+          <h3>Butter Croissant</h3>
+          <p>Flaky, buttery, and freshly baked every day.</p>
+          <div class="product-bottom">
+            <strong>₹129</strong>
+            <button class="add-button" data-name="Butter Croissant">
+              Add to cart
+            </button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">🍪</div>
+          <h3>Chocolate Cookies</h3>
+          <p>Crunchy cookies filled with chocolate chips.</p>
+          <div class="product-bottom">
+            <strong>₹149</strong>
+            <button class="add-button" data-name="Chocolate Cookies">
+              Add to cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-icon">👩‍🍳</div>
+      <div>
+        <p class="eyebrow">Made fresh with care</p>
+        <h2>Homestyle flavour in every bite</h2>
+        <p>
+          At Sweet Home, we make cakes and bakery treats with fresh
+          ingredients. Every order is prepared with care to make your
+          special moments even sweeter.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Get in touch</h2>
+      <p>For orders or questions, send us an email:</p>
+      <a href="mailto:hello@sweethome.example">hello@sweethome.example</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sweet Home Bakery. Baked fresh with love.</p>
+  </footer>
+</body>
+</html>
